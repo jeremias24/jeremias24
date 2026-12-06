@@ -1,20 +1,61 @@
-<h1 align="center">Hi 👋, I'm Jeremias</h1>
-<h3 align="center">A passionate web application developer from Philippines</h3>
+<h1 align="center">Hi 👋, I'm Jeremias Bartolome, MIT</h1>
+<h3 align="center">Software Engineer · Calamba City, Laguna, Philippines</h3>
 
-- 🔭 I’m currently working on **web applications**
-
-- 🌱 I’m currently learning **react and typescript**
-
-- 💬 Ask me about **vue and laravel**
-
-- 📫 How to reach me **jerryaxe45@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+  <a href="https://www.linkedin.com/in/jeremias-bartolome-mit-50244696/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:jerryaxe45@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://twitter.com/JBartolome63977"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.facebook.com/jeremias.bartolome/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://codeigniter.com" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" alt="codeigniter" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+I've spent 8+ years building software for manufacturing companies in the semiconductor, electronics, automotive and mold industries. Most of my work is the software a plant or office depends on: approval workflows, e-signatures, reports and dashboards that replace manual, paper-based processes.
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/jeremias24"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://www.buymeacoffee.com/jeremias24" /></a></p><br><br>
+- 🏭 **Software Engineer II** at Isuzu Philippines Corporation (2022 – present)
+- ⚛️ I work mainly in **React + TypeScript** with **Laravel** or **FastAPI**, on **Oracle**, **SQL Server** or **MySQL**, with everything running in containers
+- 🤖 I also build **AI** apps (YOLOv8 object detection, forecasting, local LLMs with Ollama) and **IoT** projects (ESP32, Arduino, Raspberry Pi)
+- 🎓 **Master in Information Technology**, Laguna State Polytechnic University (2026). My thesis uses machine learning and optical microscopy to analyze automotive paint
+- 📜 TESDA **Computer Programming NC IV**
+- 💬 Ask me about **React, Laravel, FastAPI, Oracle and Docker**
+- 📫 Reach me at **jerryaxe45@gmail.com**
+
+## 🛠️ Tech stack
+
+**Frontend**
+<br/>
+<img src="https://skillicons.dev/icons?i=react,ts,js,vue,vite,tailwind&perline=12" alt="Frontend" />
+
+**Backend**
+<br/>
+<img src="https://skillicons.dev/icons?i=php,laravel,python,fastapi,nodejs&perline=12" alt="Backend" />
+
+**Databases** (plus Oracle SQL/PL/SQL, Oracle APEX and Microsoft SQL Server)
+<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis&perline=12" alt="Databases" />
+
+**Mobile, AI & IoT**
+<br/>
+<img src="https://skillicons.dev/icons?i=react,kotlin,sklearn,arduino,raspberrypi&perline=12" alt="Mobile, AI and IoT" />
+
+**DevOps**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,gitlab,docker,kubernetes,nginx,linux,ubuntu&perline=12" alt="DevOps" />
+
+## 🚀 Featured projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Flowmira**](https://github.com/jeremias24/flowmira) | Self-hosted diagram editor with SIPOC, DMAIC, swimlane and architecture templates, plus ER diagrams drawn from a live database or DBML | React, React Flow, FastAPI, PostgreSQL |
+| [**Sphnix Ferris**](https://github.com/jeremias24/sphnix-ferris) | Open-source starter kit pairing React 19 with Laravel for Rust: token auth, CRUD, dashboard and tests, set up with one command | React 19, Rust, MySQL, Docker |
+| **Stock Forecasting** | Predicts which way a share price will move and an 80% price range N days ahead, with a chat panel that explains each forecast | FastAPI, scikit-learn, Ollama |
+| **Sphnix Fluix** | React 19 + Laravel 13 starter with Sanctum auth, light and dark themes, data tables and a command palette | React 19, Tailwind v4, Laravel 13 |
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jeremias24&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeremias24&layout=compact&hide_border=true" alt="Top languages" />
+</p>
+
+## ☕ Support
+
+<a href="https://www.buymeacoffee.com/jeremias24"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Buy me a coffee" /></a>
